@@ -1,0 +1,24 @@
+
+z=8
+gf_in="MODEL.gil$z"
+
+R=10
+startdist=${R}
+distitr=20
+ddist=3
+
+
+gf_name=bacal
+
+var=0
+
+
+for (( k=${startdist};k<=${distitr};k++))
+do
+
+var=$((${var}+${ddist}))
+echo ${var}
+
+done
+
+

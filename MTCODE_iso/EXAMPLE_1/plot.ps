@@ -1,0 +1,44 @@
+%!
+save
+20 dict begin
+/Font0 /Courier      findfont def
+/Font1 /Times-Roman  findfont def
+/Font2 /Times-Italic findfont def
+/Font3 /Times-Bold   findfont def
+/PatDict 256 dict def
+/PatFontDict 20 dict def
+PatFontDict begin
+  /FontMatrix [0.03125 0 0 0.03125 0 0] def
+  /FontType 3 def
+  /FontBBox [0 0 32 32] def
+  /Encoding 256 array def
+  0 1 255 {
+    Encoding exch
+    dup /sn exch 3 string cvs def
+    /s 3 sn length add string def
+    (pat) s copy pop
+    s 3 sn putinterval
+    s cvn
+    put
+  } for
+  /BuildChar {
+    32 0
+    0 0 32 32
+    setcachedevice
+    exch begin
+      Encoding exch get
+      PatDict  exch get
+      32 exch 32 exch true exch [1.025 0 0 1.025 0 0] exch imagemask
+    end
+  } bind def
+end
+/PatFontName PatFontDict definefont pop
+/PatFont /PatFontName findfont 32 scalefont def
+/TStr 1 string def
+0.24 0.24 scale
+2550 0 translate
+1 1 scale
+90 rotate
+showpage
+end
+restore

@@ -1,0 +1,234 @@
+#!/bin/bash
+
+source ./tdmt.config.linux
+
+
+ls *E.M.SAC> listE
+ls *N.M.SAC> listN
+ls *Z.M.SAC> listZ
+
+declare -a nameE 
+declare -a nameN 
+declare -a nameZ 
+
+
+contE=0;
+for next in `cat listE`
+do
+nameE[$contE]=$next
+contE=$((contE+1))
+done
+
+contN=0;
+for next in `cat listN`
+do
+nameN[$contN]=$next
+contN=$((contN+1))
+done
+
+
+contZ=0;
+for next in `cat listZ`
+do
+nameZ[$contZ]=$next
+contZ=$((contZ+1))
+done
+
+
+if (($contN != $contE &&  $contN != $contZ && $contE != $contZ)); then
+echo  not all N E Z components present.
+exit
+fi
+
+
+
+
+#echo ${nameE[@]}
+
+
+#deconvoluciona los sismogramas los pasa a centimetros, los rota y crea los archivos helm, aquí a diferencia con Dreger no se integra por lo que supongo que los datos están en ...?
+
+#los sismogramas se interpolaran a 1 muestra por seg 
+DT_int=1.0
+
+EVLO=-123.6000 
+EVLA=48.3000
+
+LCRN=0.02 
+HCRN=0.05
+
+
+rm debug
+1>debug
+
+if [ -f 'debug' ]; then
+
+for ((k=0;k<contE;k++))
+do
+
+
+IFS='.'  read -ra splited_E <<< ${nameE[k]}
+IFS='.'  read -ra splited_N <<< ${nameN[k]}
+IFS='.'  read -ra splited_Z <<< ${nameZ[k]}
+
+sac << eof
+
+setbb dt_int "${DT_int}"
+getbb dt_int
+
+setbb nameE "${nameE[k]}"
+getbb nameE
+
+setbb nameN "${nameN[k]}"
+getbb nameN
+
+setbb nameZ "${nameZ[k]}"
+getbb nameZ
+
+setbb lcrn $LCRN
+getbb lcrn
+
+setbb hcrn $HCRN
+getbb hcrn
+
+setbb evla $EVLA
+getbb evla
+
+setbb evlo $EVLO
+getbb evlo
+
+setbb zp_file_E "${splited_E[7]}_${splited_E[9]}.zp"
+getbb zp_file_E
+
+setbb zp_file_N "${splited_N[7]}_${splited_N[9]}.zp"
+getbb zp_file_N
+
+setbb zp_file_Z "${splited_Z[7]}_${splited_Z[9]}.zp"
+getbb zp_file_Z
+
+
+read %nameE
+rmean
+transfer from polezero s  zp/%zp_file_E
+mul 100
+ch evla %evla evlo %evlo
+write tmpe
+
+read %nameN
+rmean
+transfer from polezero s  zp/%zp_file_N
+mul 100
+ch evla %evla evlo %evlo
+write tmpn
+
+
+read %nameZ
+rmean
+transfer from polezero s  zp/%zp_file_Z
+mul 100
+ch evla %evla evlo %evlo
+write tmpz
+
+
+read tmpe tmpn
+rot
+read more tmpz
+
+bp co %lcrn %hcrn p 2
+interpolate delta %dt_int
+write tmp2 tmp1 tmp3
+
+r tmpe
+lh
+ 
+quit
+quit
+eof
+
+$REDI_MT_BINDIR/sac2helm out=${splited_E[7]}.helm
+
+done
+
+fi
+
+
+#imprime la primera parte del archivo mt_inv.in
+
+
+z=55
+zcor=$((543-55))
+
+TWIND=120
+
+
+dir_gf=/home/edahi/Make_Green/gf_CAS_LONG
+gf_name=gf_gil
+
+declare -a R_array
+
+rm mt_inv.in
+echo ${contE} $z 1 1 >> mt_inv.in
+
+
+#calcula la distancia y el azimut
+
+cont=0
+for next in `cat listE`
+do
+
+IFS=' '  read -ra delta_azimuth <<< `./dist_azi_sac ${next}  ${EVLO} ${EVLA}`
+IFS=' '  read  dist <<< `./distance_sac ${next}  ${EVLO} ${EVLA}`
+IFS='.'  read -ra splited_E <<< ${nameE[cont]}
+
+R_array[${cont}]=${dist}
+
+
+echo  ${splited_E[7]}.helm ${delta_azimuth[@]} ${zcor} $TWIND >> mt_inv.in
+echo  ${splited_E[7]}.helm ${delta_azimuth[@]} ${zcor} $TWIND 
+
+cont=$((${cont}+1))
+
+done
+
+numR=${cont}
+
+
+
+
+#escribe la parte final del archivo mt_inv.in
+
+for (( k=0;k<${numR};k++))
+do
+
+./interpolate4_disp ${gf_name}_$k.disp $dir_gf ${R_array[$k]} $z
+
+echo ${gf_name}_$k 0 $TWIND >> mt_inv.in
+
+done
+
+
+#filtra las funciones de Green
+
+#!/bin/bash
+ls *.disp> list_disp
+
+for next in `cat list_disp`
+do
+
+  IFS='.'  read -ra next_splited <<< $next
+
+echo csh ./run_filter $next ${next_splited[0]} $LCRN $HCRN
+
+csh ./run_filter $next ${next_splited[0]} $LCRN $HCRN
+
+
+done
+
+#hace la inversion y grafica el mecanismo focal
+
+
+$REDI_MT_BINDIR/tdmt_invc>plot
+$REDI_MT_BINDIR/psigl<plot>plot.ps
+
+
+

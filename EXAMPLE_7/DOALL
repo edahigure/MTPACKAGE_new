@@ -1,0 +1,4 @@
+source tdmt.config.linux
+$REDI_MT_BINDIR/tdmt_invc>plot
+$REDI_MT_BINDIR/psigl<plot>plot.ps
+

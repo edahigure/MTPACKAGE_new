@@ -1,0 +1,21 @@
+2.6 &  9.13e+19  \\ 
+\cline{1-7}
+\rule[-1ex]{0pt}{3.5ex} Mecanismo focal   & acimut 1 & acimut 2  & buzamiento 1 & buzamiento 2 & slip 1 & slip 2 \\ 
+\cline{1-7}
+\rule[-1ex]{0pt}{3.5ex}  -   & 20  & 275  & 70  & 54  & 39  & 155 \\ 
+\cline{1-7}
+\rule[-1ex]{0pt}{3.5ex} pclvd & mxx(e+25) & myy & mxy & mxz & myz & mzz \\ 
+\cline{1-7}
+\rule[-1ex]{0pt}{3.5ex} 8 & 0.000048 & -0.000012 &  -0.000061 &  0.000009  & 0.000052 & -0.000035  \\ 
+\cline{1-7}
+\end{tabular} \end{center}
+\end{table}
+Mo=9.1326e+19
+Mw=2.6
+Strike=20 ; 275
+Rake=39 ; 155
+Dip=70 ; 54
+Pdc=92
+Pclvd=8
+Piso=0
+mxx=0.476883  myy=-0.124545  mxy=-0.610911  mxz=0.088276  myz=0.520183 mzz=-0.352339 

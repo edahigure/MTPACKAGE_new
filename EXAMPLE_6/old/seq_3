@@ -1,0 +1,52 @@
+#!/bin/bash
+#empieza a calcular las funciones de Green
+
+NN_cut=200
+
+
+LCRN=0.02 
+HCRN=0.05
+
+
+NN_GF=1024
+DT_GF=0.5
+DT_int=1.0
+
+
+z=8
+z=8
+gf_in="MODEL.gil$z"
+
+R=125
+startdist=${R}
+distitr=16
+ddist=5
+
+gf_name=gil7_
+
+echo ./model_exe $gf_in $NN_GF $DT_GF $z $startdist $distitr $ddist
+#     ./model_exe $gf_in $NN_GF $DT_GF $z $startdist $distitr $ddist
+
+#rm GREEN.1
+#$REDI_MT_BINDIR/FKRPROG <${gf_in}
+
+
+echo ./run_fkrsort ${gf_name} $startdist $z $distitr $ddist  $NN_GF $DT_GF
+
+     ./run_fkrsort ${gf_name} $startdist $z $distitr $ddist  $NN_GF $DT_GF
+
+
+
+
+ls *.disp> list
+
+for next in `cat list`
+do
+
+  IFS='.'  read -ra next_splited <<< $next
+
+csh ./run_filter $next ${next_splited[0]} $LCRN $HCRN $NN_GF $DT_GF $NN_cut $DT_int
+
+done
+
+

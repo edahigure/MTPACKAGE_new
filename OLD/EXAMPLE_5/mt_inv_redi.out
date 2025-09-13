@@ -1,0 +1,64 @@
+Depth=8
+Station Information
+Station(0): BKS.helm  R=142.1km  AZI=331.5  W=1.162  Zcor=120
+Station(1): CMB.helm  R=171.2km  AZI=33.6  W=1.400  Zcor=120
+Station(2): KCC.helm  R=201.1km  AZI=71.1  W=1.645  Zcor=120
+Station(3): PKD.helm  R=122.3km  AZI=137.0  W=1.000  Zcor=120
+Depth=8
+Station Information
+Station(0): BKS.helm  R=142.1km  AZI=331.5  W=1.162  Zcor=120
+Station(1): CMB.helm  R=171.2km  AZI=33.6  W=1.400  Zcor=120
+Station(2): PKD.helm  R=122.3km  AZI=137.0  W=1.000  Zcor=120
+Depth=8
+Station Information
+Station(0): BKS.helm  R=142.1km  AZI=331.5  W=1.162  Zcor=120
+Station(1): CMB.helm  R=171.2km  AZI=33.6  W=1.400  Zcor=120
+Station(2): PKD.helm  R=122.3km  AZI=137.0  W=1.000  Zcor=120
+Depth=8
+Station Information
+Station(0): BKS.helm  R=142.0km  AZI=331.0  W=1.164  Zcor=120
+Station(1): CMB.helm  R=171.0km  AZI=33.0  W=1.402  Zcor=120
+Station(2): PKD.helm  R=122.0km  AZI=137.0  W=1.000  Zcor=120
+Depth=8
+Station Information
+Station(0): BKS.helm  R=142.0km  AZI=331.0  W=1.164  Zcor=120
+Station(1): CMB.helm  R=171.0km  AZI=33.0  W=1.402  Zcor=120
+Station(2): PKD.helm  R=122.0km  AZI=137.0  W=1.000  Zcor=120
+Depth=8
+Station Information
+Station(0): BKS.helm  R=142.0km  AZI=331.0  W=1.164  Zcor=120
+Station(1): CMB.helm  R=171.0km  AZI=33.0  W=1.402  Zcor=120
+Station(2): PKD.helm  R=122.0km  AZI=137.0  W=1.000  Zcor=120
+Depth=8
+Station Information
+Station(0): BKS.helm  R=142.0km  AZI=331.0  W=1.164  Zcor=120
+Station(1): CMB.helm  R=171.0km  AZI=33.0  W=1.402  Zcor=120
+Station(2): PKD.helm  R=122.0km  AZI=137.0  W=1.000  Zcor=120
+Depth=8
+Station Information
+Station(0): BKS.helm  R=142.0km  AZI=331.0  W=1.164  Zcor=120
+Station(1): CMB.helm  R=171.0km  AZI=33.0  W=1.402  Zcor=120
+Station(2): PKD.helm  R=122.0km  AZI=137.0  W=1.000  Zcor=120
+Depth=8
+Station Information
+Station(0): BKS_f0.05.data  R=142.0km  AZI=331.0  W=1.164  Zcor=51
+Station(1): CMB_f0.05.data  R=171.0km  AZI=33.6  W=1.402  Zcor=0
+Station(2): PKD_f0.05.data  R=122.0km  AZI=137.0  W=1.000  Zcor=50
+Mxx=0.000
+Mxy=0.000
+Mxz=-0.000
+Myy=0.000
+Myz=-0.000
+Mzz=-0.000
+Mo=2.34809e-11
+Mw=-17.8
+Strike=142 ; 351
+Rake=-107 ; -65
+Dip=58 ; 36
+Pdc=21
+Pclvd=79
+Piso=0
+Variance=8.059e-07
+VarRed=2.022e+00
+Var/Pdc=3.814e-08
+Quality=0

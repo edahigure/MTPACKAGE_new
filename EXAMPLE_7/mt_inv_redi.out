@@ -1,0 +1,3755 @@
+Depth=1
+Station Information
+Station(0): LRIV.helm  R=1267.0km  AZI=353.1  W=1.051  Zcor=0
+Station(1): B05D.helm  R=1280.0km  AZI=357.9  W=1.062  Zcor=22
+Station(2): D03D.helm  R=1205.2km  AZI=354.1  W=1.000  Zcor=7
+Station(3): DOSE.helm  R=1224.4km  AZI=354.7  W=1.016  Zcor=0
+Station(4): LRIV.helm  R=1267.0km  AZI=353.1  W=1.051  Zcor=0
+Station(5): B05D.helm  R=1280.0km  AZI=357.9  W=1.062  Zcor=22
+Station(6): D03D.helm  R=1205.2km  AZI=354.1  W=1.000  Zcor=7
+Station(7): DOSE.helm  R=1224.4km  AZI=354.7  W=1.016  Zcor=0
+Mxx=435.851
+Mxy=-36.697
+Mxz=35.342
+Myy=-536.062
+Myz=71.287
+Mzz=100.210
+Mo=4.93014e+22
+Mw=4.4
+Strike=313 ; 43
+Rake=-8 ; -179
+Dip=89 ; 82
+Pdc=61
+Pclvd=39
+Piso=0
+Variance=5.855e-09
+VarRed=1.067e+00
+Var/Pdc=9.531e-11
+Quality=0
+Depth=1
+Station Information
+Station(0): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=0
+Station(1): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=0
+Station(2): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=0
+Station(3): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=0
+Station(4): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=0
+Station(5): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=0
+Station(6): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=0
+Station(7): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=0
+Mxx=-174.271
+Mxy=224.145
+Mxz=97.625
+Myy=336.472
+Myz=17.700
+Mzz=-162.201
+Mo=3.67296e+22
+Mw=4.3
+Strike=299 ; 201
+Rake=-154 ; -19
+Dip=73 ; 65
+Pdc=45
+Pclvd=55
+Piso=0
+Variance=1.631e-08
+VarRed=8.023e-01
+Var/Pdc=3.595e-10
+Quality=0
+Depth=1
+Station Information
+Station(0): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=0
+Station(1): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=0
+Station(2): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=0
+Station(3): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=0
+Mxx=-174.271
+Mxy=224.145
+Mxz=97.625
+Myy=336.472
+Myz=17.700
+Mzz=-162.201
+Mo=3.67296e+22
+Mw=4.3
+Strike=299 ; 201
+Rake=-154 ; -19
+Dip=73 ; 65
+Pdc=45
+Pclvd=55
+Piso=0
+Variance=1.635e-08
+VarRed=8.023e-01
+Var/Pdc=3.603e-10
+Quality=0
+Depth=1
+Depth=1
+Depth=1
+Depth=1
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=14
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=12
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=1599
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=0
+Mxx=-139666.171
+Mxy=280116.408
+Mxz=32099.687
+Myy=283240.811
+Myz=21913.143
+Mzz=-143574.640
+Mo=3.53297e+25
+Mw=6.3
+Strike=289 ; 198
+Rake=-172 ; -3
+Dip=87 ; 82
+Pdc=33
+Pclvd=67
+Piso=0
+Variance=2.229e-02
+VarRed=5.647e-01
+Var/Pdc=6.818e-04
+Quality=0
+Depth=1
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=410
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=410
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=410
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=410
+Mxx=126.230
+Mxy=1646.540
+Mxz=1161.756
+Myy=198.788
+Myz=493.160
+Mzz=-325.018
+Mo=2.02528e+23
+Mw=4.8
+Strike=274 ; 183
+Rake=-144 ; -1
+Dip=89 ; 54
+Pdc=47
+Pclvd=53
+Piso=0
+Variance=4.297e-08
+VarRed=1.579e+01
+Var/Pdc=9.077e-10
+Quality=0
+Depth=1
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=410
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=410
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=410
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=410
+Mxx=126.230
+Mxy=1646.540
+Mxz=1161.756
+Myy=198.788
+Myz=493.160
+Mzz=-325.018
+Mo=2.02528e+23
+Mw=4.8
+Strike=274 ; 183
+Rake=-144 ; -1
+Dip=89 ; 54
+Pdc=47
+Pclvd=53
+Piso=0
+Variance=4.297e-08
+VarRed=1.579e+01
+Var/Pdc=9.077e-10
+Quality=0
+Depth=1
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=410
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=410
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=410
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=410
+Mxx=126.230
+Mxy=1646.540
+Mxz=1161.756
+Myy=198.788
+Myz=493.160
+Mzz=-325.018
+Mo=2.02528e+23
+Mw=4.8
+Strike=274 ; 183
+Rake=-144 ; -1
+Dip=89 ; 54
+Pdc=47
+Pclvd=53
+Piso=0
+Variance=4.297e-08
+VarRed=1.579e+01
+Var/Pdc=9.077e-10
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=540
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=540
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=540
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=540
+Mxx=295.323
+Mxy=697.263
+Mxz=-1046.647
+Myy=-148.276
+Myz=-133.710
+Mzz=-147.048
+Mo=1.26892e+23
+Mw=4.7
+Strike=90 ; 353
+Rake=-123 ; -8
+Dip=86 ; 33
+Pdc=62
+Pclvd=38
+Piso=0
+Variance=7.549e-08
+VarRed=4.382e+00
+Var/Pdc=1.227e-09
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=540
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=540
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=540
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=540
+Mxx=6360.073
+Mxy=-24354.306
+Mxz=-1333.638
+Myy=-13726.346
+Myz=-1489.750
+Mzz=7366.273
+Mo=2.63987e+24
+Mw=5.6
+Strike=101 ; 191
+Rake=-3 ; -179
+Dip=89 ; 87
+Pdc=50
+Pclvd=50
+Piso=0
+Variance=4.785e-06
+VarRed=1.896e+01
+Var/Pdc=9.485e-08
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=540
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=540
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=540
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=540
+Mxx=-3.578
+Mxy=0.585
+Mxz=-0.171
+Myy=11.725
+Myz=-7.712
+Mzz=-8.148
+Mo=1.25889e+21
+Mw=3.4
+Strike=179 ; 357
+Rake=-89 ; -92
+Dip=64 ; 26
+Pdc=50
+Pclvd=50
+Piso=0
+Variance=1.883e-11
+VarRed=3.202e+00
+Var/Pdc=3.768e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=540
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=540
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=540
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=540
+Mxx=-0.550
+Mxy=0.682
+Mxz=-3.894
+Myy=5.154
+Myz=-11.515
+Mzz=-4.604
+Mo=1.312e+21
+Mw=3.4
+Strike=162 ; 7
+Rake=-95 ; -66
+Dip=79 ; 12
+Pdc=94
+Pclvd=6
+Piso=0
+Variance=1.846e-11
+VarRed=2.926e+00
+Var/Pdc=1.968e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=540
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=540
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=540
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=540
+Mxx=-0.550
+Mxy=0.682
+Mxz=-3.894
+Myy=5.154
+Myz=-11.515
+Mzz=-4.604
+Mo=1.312e+21
+Mw=3.4
+Strike=162 ; 7
+Rake=-95 ; -66
+Dip=79 ; 12
+Pdc=94
+Pclvd=6
+Piso=0
+Variance=1.846e-11
+VarRed=2.926e+00
+Var/Pdc=1.968e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=540
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=540
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=540
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=540
+Mxx=-0.550
+Mxy=0.682
+Mxz=-3.894
+Myy=5.154
+Myz=-11.515
+Mzz=-4.604
+Mo=1.312e+21
+Mw=3.4
+Strike=162 ; 7
+Rake=-95 ; -66
+Dip=79 ; 12
+Pdc=94
+Pclvd=6
+Piso=0
+Variance=1.846e-11
+VarRed=2.926e+00
+Var/Pdc=1.968e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-3.466
+Mxy=2.757
+Mxz=-5.422
+Myy=11.291
+Myz=-7.607
+Mzz=-7.825
+Mo=1.3812e+21
+Mw=3.4
+Strike=149 ; 17
+Rake=-112 ; -46
+Dip=69 ; 30
+Pdc=68
+Pclvd=32
+Piso=0
+Variance=1.716e-11
+VarRed=3.028e+00
+Var/Pdc=2.541e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-14.392
+Mxy=-7.427
+Mxz=17.805
+Myy=-2.472
+Myz=20.943
+Mzz=16.864
+Mo=3.2536e+21
+Mw=3.6
+Strike=135 ; 278
+Rake=101 ; 55
+Dip=75 ; 19
+Pdc=93
+Pclvd=7
+Piso=0
+Variance=9.301e-12
+VarRed=4.508e+01
+Var/Pdc=1.000e-13
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-3.387
+Mxy=2.686
+Mxz=-5.424
+Myy=10.981
+Myz=-7.891
+Mzz=-7.595
+Mo=1.37613e+21
+Mw=3.4
+Strike=149 ; 17
+Rake=-111 ; -46
+Dip=70 ; 29
+Pdc=68
+Pclvd=32
+Piso=0
+Variance=1.717e-11
+VarRed=3.041e+00
+Var/Pdc=2.537e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-14.423
+Mxy=-7.262
+Mxz=17.970
+Myy=-2.024
+Myz=20.982
+Mzz=16.448
+Mo=3.25016e+21
+Mw=3.6
+Strike=135 ; 277
+Rake=102 ; 53
+Dip=75 ; 19
+Pdc=93
+Pclvd=7
+Piso=0
+Variance=9.314e-12
+VarRed=4.501e+01
+Var/Pdc=9.965e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-14.294
+Mxy=-7.359
+Mxz=17.958
+Myy=-2.341
+Myz=20.948
+Mzz=16.635
+Mo=3.25244e+21
+Mw=3.6
+Strike=135 ; 278
+Rake=101 ; 54
+Dip=75 ; 19
+Pdc=93
+Pclvd=7
+Piso=0
+Variance=9.306e-12
+VarRed=4.504e+01
+Var/Pdc=9.960e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-14.294
+Mxy=-7.359
+Mxz=17.958
+Myy=-2.341
+Myz=20.948
+Mzz=16.635
+Mo=3.25244e+21
+Mw=3.6
+Strike=135 ; 278
+Rake=101 ; 54
+Dip=75 ; 19
+Pdc=93
+Pclvd=7
+Piso=0
+Variance=9.306e-12
+VarRed=4.504e+01
+Var/Pdc=9.960e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-14.294
+Mxy=-7.359
+Mxz=17.958
+Myy=-2.341
+Myz=20.948
+Mzz=16.635
+Mo=3.25244e+21
+Mw=3.6
+Strike=135 ; 278
+Rake=101 ; 54
+Dip=75 ; 19
+Pdc=93
+Pclvd=7
+Piso=0
+Variance=9.306e-12
+VarRed=4.504e+01
+Var/Pdc=9.960e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-14.294
+Mxy=-7.359
+Mxz=17.958
+Myy=-2.341
+Myz=20.948
+Mzz=16.635
+Mo=3.25244e+21
+Mw=3.6
+Strike=135 ; 278
+Rake=101 ; 54
+Dip=75 ; 19
+Pdc=93
+Pclvd=7
+Piso=0
+Variance=9.306e-12
+VarRed=4.504e+01
+Var/Pdc=9.960e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-14.294
+Mxy=-7.359
+Mxz=17.958
+Myy=-2.341
+Myz=20.948
+Mzz=16.635
+Mo=3.25244e+21
+Mw=3.6
+Strike=135 ; 278
+Rake=101 ; 54
+Dip=75 ; 19
+Pdc=93
+Pclvd=7
+Piso=0
+Variance=9.306e-12
+VarRed=4.504e+01
+Var/Pdc=9.960e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-14.294
+Mxy=-7.359
+Mxz=17.958
+Myy=-2.341
+Myz=20.948
+Mzz=16.635
+Mo=3.25244e+21
+Mw=3.6
+Strike=135 ; 278
+Rake=101 ; 54
+Dip=75 ; 19
+Pdc=93
+Pclvd=7
+Piso=0
+Variance=9.306e-12
+VarRed=4.504e+01
+Var/Pdc=9.960e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-14.294
+Mxy=-7.359
+Mxz=17.958
+Myy=-2.341
+Myz=20.948
+Mzz=16.635
+Mo=3.25244e+21
+Mw=3.6
+Strike=135 ; 278
+Rake=101 ; 54
+Dip=75 ; 19
+Pdc=93
+Pclvd=7
+Piso=0
+Variance=9.306e-12
+VarRed=4.504e+01
+Var/Pdc=9.960e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-14.294
+Mxy=-7.359
+Mxz=17.958
+Myy=-2.341
+Myz=20.948
+Mzz=16.635
+Mo=3.25244e+21
+Mw=3.6
+Strike=135 ; 278
+Rake=101 ; 54
+Dip=75 ; 19
+Pdc=93
+Pclvd=7
+Piso=0
+Variance=9.306e-12
+VarRed=4.504e+01
+Var/Pdc=9.960e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-14.294
+Mxy=-7.359
+Mxz=17.958
+Myy=-2.341
+Myz=20.948
+Mzz=16.635
+Mo=3.25244e+21
+Mw=3.6
+Strike=135 ; 278
+Rake=101 ; 54
+Dip=75 ; 19
+Pdc=93
+Pclvd=7
+Piso=0
+Variance=9.306e-12
+VarRed=4.504e+01
+Var/Pdc=9.960e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-14.294
+Mxy=-7.359
+Mxz=17.958
+Myy=-2.341
+Myz=20.948
+Mzz=16.635
+Mo=3.25244e+21
+Mw=3.6
+Strike=135 ; 278
+Rake=101 ; 54
+Dip=75 ; 19
+Pdc=93
+Pclvd=7
+Piso=0
+Variance=9.306e-12
+VarRed=4.504e+01
+Var/Pdc=9.960e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=5.707
+Mxy=2.378
+Mxz=0.654
+Myy=-2.296
+Myz=-4.568
+Mzz=-3.412
+Mo=7.09043e+20
+Mw=3.2
+Strike=141 ; 251
+Rake=-40 ; -146
+Dip=63 ; 55
+Pdc=65
+Pclvd=35
+Piso=0
+Variance=1.706e-11
+VarRed=1.832e+00
+Var/Pdc=2.635e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-14.294
+Mxy=-7.359
+Mxz=17.958
+Myy=-2.341
+Myz=20.948
+Mzz=16.635
+Mo=3.25244e+21
+Mw=3.6
+Strike=135 ; 278
+Rake=101 ; 54
+Dip=75 ; 19
+Pdc=93
+Pclvd=7
+Piso=0
+Variance=9.306e-12
+VarRed=4.504e+01
+Var/Pdc=9.960e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-14.294
+Mxy=-7.359
+Mxz=17.958
+Myy=-2.341
+Myz=20.948
+Mzz=16.635
+Mo=3.25244e+21
+Mw=3.6
+Strike=135 ; 278
+Rake=101 ; 54
+Dip=75 ; 19
+Pdc=93
+Pclvd=7
+Piso=0
+Variance=9.306e-12
+VarRed=4.504e+01
+Var/Pdc=9.960e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=5.707
+Mxy=2.378
+Mxz=0.654
+Myy=-2.296
+Myz=-4.568
+Mzz=-3.412
+Mo=7.09043e+20
+Mw=3.2
+Strike=141 ; 251
+Rake=-40 ; -146
+Dip=63 ; 55
+Pdc=65
+Pclvd=35
+Piso=0
+Variance=1.706e-11
+VarRed=1.832e+00
+Var/Pdc=2.635e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-14.294
+Mxy=-7.359
+Mxz=17.958
+Myy=-2.341
+Myz=20.948
+Mzz=16.635
+Mo=3.25244e+21
+Mw=3.6
+Strike=135 ; 278
+Rake=101 ; 54
+Dip=75 ; 19
+Pdc=93
+Pclvd=7
+Piso=0
+Variance=9.306e-12
+VarRed=4.504e+01
+Var/Pdc=9.960e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-0.717
+Mxy=3.485
+Mxz=1.596
+Myy=-1.814
+Myz=4.493
+Mzz=2.531
+Mo=6.2545e+20
+Mw=3.2
+Strike=182 ; 73
+Rake=53 ; 156
+Dip=75 ; 40
+Pdc=68
+Pclvd=32
+Piso=0
+Variance=1.685e-11
+VarRed=2.374e+00
+Var/Pdc=2.463e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-14.294
+Mxy=-7.359
+Mxz=17.958
+Myy=-2.341
+Myz=20.948
+Mzz=16.635
+Mo=3.25244e+21
+Mw=3.6
+Strike=135 ; 278
+Rake=101 ; 54
+Dip=75 ; 19
+Pdc=93
+Pclvd=7
+Piso=0
+Variance=9.306e-12
+VarRed=4.504e+01
+Var/Pdc=9.960e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-0.717
+Mxy=3.485
+Mxz=1.596
+Myy=-1.814
+Myz=4.493
+Mzz=2.531
+Mo=6.2545e+20
+Mw=3.2
+Strike=182 ; 73
+Rake=53 ; 156
+Dip=75 ; 40
+Pdc=68
+Pclvd=32
+Piso=0
+Variance=1.685e-11
+VarRed=2.374e+00
+Var/Pdc=2.463e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-14.294
+Mxy=-7.359
+Mxz=17.958
+Myy=-2.341
+Myz=20.948
+Mzz=16.635
+Mo=3.25244e+21
+Mw=3.6
+Strike=135 ; 278
+Rake=101 ; 54
+Dip=75 ; 19
+Pdc=93
+Pclvd=7
+Piso=0
+Variance=9.306e-12
+VarRed=4.504e+01
+Var/Pdc=9.960e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-0.717
+Mxy=3.485
+Mxz=1.596
+Myy=-1.814
+Myz=4.493
+Mzz=2.531
+Mo=6.2545e+20
+Mw=3.2
+Strike=182 ; 73
+Rake=53 ; 156
+Dip=75 ; 40
+Pdc=68
+Pclvd=32
+Piso=0
+Variance=1.685e-11
+VarRed=2.374e+00
+Var/Pdc=2.463e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=545
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=545
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=545
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=545
+Mxx=0.528
+Mxy=5.339
+Mxz=-0.196
+Myy=-2.313
+Myz=-0.451
+Mzz=1.786
+Mo=5.56036e+20
+Mw=3.1
+Strike=353 ; 262
+Rake=7 ; 175
+Dip=85 ; 83
+Pdc=46
+Pclvd=54
+Piso=0
+Variance=1.617e-11
+VarRed=1.765e+00
+Var/Pdc=3.501e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=540
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=540
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=540
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=540
+Mxx=-3.003
+Mxy=0.776
+Mxz=4.238
+Myy=1.148
+Myz=9.765
+Mzz=1.855
+Mo=1.07077e+21
+Mw=3.3
+Strike=154 ; 255
+Rake=96 ; 11
+Dip=89 ; 6
+Pdc=53
+Pclvd=47
+Piso=0
+Variance=1.784e-11
+VarRed=3.541e+00
+Var/Pdc=3.378e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=539
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=539
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=539
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=539
+Mxx=-3.630
+Mxy=0.104
+Mxz=4.992
+Myy=2.481
+Myz=10.609
+Mzz=1.149
+Mo=1.19708e+21
+Mw=3.4
+Strike=151 ; 242
+Rake=102 ; 1
+Dip=90 ; 12
+Pdc=63
+Pclvd=37
+Piso=0
+Variance=1.810e-11
+VarRed=3.601e+00
+Var/Pdc=2.878e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=549
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=549
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=549
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=549
+Mxx=0.659
+Mxy=6.759
+Mxz=-3.322
+Myy=0.286
+Myz=-9.854
+Mzz=-0.945
+Mo=1.21817e+21
+Mw=3.4
+Strike=170 ; 265
+Rake=-59 ; -173
+Dip=87 ; 31
+Pdc=58
+Pclvd=42
+Piso=0
+Variance=1.539e-11
+VarRed=4.490e+00
+Var/Pdc=2.653e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=549
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=549
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=549
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=549
+Mxx=0.267
+Mxy=4.535
+Mxz=-2.373
+Myy=0.020
+Myz=-5.421
+Mzz=-0.287
+Mo=7.19699e+20
+Mw=3.2
+Strike=172 ; 263
+Rake=-53 ; -179
+Dip=89 ; 37
+Pdc=46
+Pclvd=54
+Piso=0
+Variance=1.440e-11
+VarRed=1.951e+00
+Var/Pdc=3.163e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-17.951
+Mxy=40.396
+Mxz=-3.352
+Myy=17.489
+Myz=-37.979
+Mzz=0.462
+Mo=5.75684e+21
+Mw=3.8
+Strike=11 ; 278
+Rake=39 ; 175
+Dip=86 ; 51
+Pdc=66
+Pclvd=34
+Piso=0
+Variance=1.879e-11
+VarRed=5.506e+00
+Var/Pdc=2.845e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=0.595
+Mxy=2.336
+Mxz=2.834
+Myy=-2.625
+Myz=7.581
+Mzz=2.031
+Mo=8.71446e+20
+Mw=3.3
+Strike=165 ; 58
+Rake=71 ; 162
+Dip=84 ; 20
+Pdc=79
+Pclvd=21
+Piso=0
+Variance=1.345e-11
+VarRed=3.146e+00
+Var/Pdc=1.703e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-0.717
+Mxy=3.485
+Mxz=1.596
+Myy=-1.814
+Myz=4.493
+Mzz=2.531
+Mo=6.2545e+20
+Mw=3.2
+Strike=182 ; 73
+Rake=53 ; 156
+Dip=75 ; 40
+Pdc=68
+Pclvd=32
+Piso=0
+Variance=1.685e-11
+VarRed=2.374e+00
+Var/Pdc=2.463e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=0.537
+Mxy=2.404
+Mxz=2.847
+Myy=-2.699
+Myz=7.448
+Mzz=2.162
+Mo=8.63953e+20
+Mw=3.3
+Strike=165 ; 58
+Rake=70 ; 162
+Dip=84 ; 21
+Pdc=77
+Pclvd=23
+Piso=0
+Variance=1.528e-11
+VarRed=4.240e+00
+Var/Pdc=1.984e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=544
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=544
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=544
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=544
+Mxx=0.993
+Mxy=3.239
+Mxz=2.084
+Myy=-2.923
+Myz=5.466
+Mzz=1.930
+Mo=7.1458e+20
+Mw=3.2
+Strike=169 ; 65
+Rake=57 ; 163
+Dip=81 ; 34
+Pdc=84
+Pclvd=16
+Piso=0
+Variance=1.504e-11
+VarRed=3.278e+00
+Var/Pdc=1.797e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=544
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=544
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=544
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=544
+Mxx=0.993
+Mxy=3.239
+Mxz=2.084
+Myy=-2.923
+Myz=5.466
+Mzz=1.930
+Mo=7.1458e+20
+Mw=3.2
+Strike=169 ; 65
+Rake=57 ; 163
+Dip=81 ; 34
+Pdc=84
+Pclvd=16
+Piso=0
+Variance=1.504e-11
+VarRed=3.278e+00
+Var/Pdc=1.797e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=545
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=545
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=545
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=545
+Mxx=1.272
+Mxy=3.940
+Mxz=1.259
+Myy=-2.839
+Myz=3.288
+Mzz=1.567
+Mo=5.82711e+20
+Mw=3.1
+Strike=171 ; 72
+Rake=40 ; 165
+Dip=78 ; 51
+Pdc=93
+Pclvd=7
+Piso=0
+Variance=1.484e-11
+VarRed=2.327e+00
+Var/Pdc=1.588e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=546
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=546
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=546
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=546
+Mxx=1.343
+Mxy=4.453
+Mxz=0.383
+Myy=-2.460
+Myz=1.011
+Mzz=1.117
+Mo=4.98751e+20
+Mw=3.1
+Strike=169 ; 78
+Rake=14 ; 173
+Dip=84 ; 76
+Pdc=65
+Pclvd=35
+Piso=0
+Variance=1.468e-11
+VarRed=1.574e+00
+Var/Pdc=2.250e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=547
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=547
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=547
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=547
+Mxx=1.195
+Mxy=4.736
+Mxz=-0.528
+Myy=-1.821
+Myz=-1.264
+Mzz=0.626
+Mo=5.17307e+20
+Mw=3.1
+Strike=352 ; 260
+Rake=16 ; 174
+Dip=84 ; 74
+Pdc=85
+Pclvd=15
+Piso=0
+Variance=1.456e-11
+VarRed=1.194e+00
+Var/Pdc=1.706e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=549
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=549
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=549
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=549
+Mxx=0.267
+Mxy=4.535
+Mxz=-2.373
+Myy=0.020
+Myz=-5.421
+Mzz=-0.287
+Mo=7.19699e+20
+Mw=3.2
+Strike=172 ; 263
+Rake=-53 ; -179
+Dip=89 ; 37
+Pdc=46
+Pclvd=54
+Piso=0
+Variance=1.440e-11
+VarRed=1.951e+00
+Var/Pdc=3.163e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=550
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=550
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=550
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=550
+Mxx=-0.455
+Mxy=4.060
+Mxz=-3.254
+Myy=1.084
+Myz=-7.134
+Mzz=-0.629
+Mo=8.48479e+20
+Mw=3.3
+Strike=164 ; 270
+Rake=-70 ; -163
+Dip=84 ; 21
+Pdc=39
+Pclvd=61
+Piso=0
+Variance=1.428e-11
+VarRed=3.068e+00
+Var/Pdc=3.618e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=550
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=550
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=550
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=550
+Mxx=0.123
+Mxy=6.372
+Mxz=-3.926
+Myy=1.404
+Myz=-11.491
+Mzz=-1.527
+Mo=1.34844e+21
+Mw=3.4
+Strike=167 ; 270
+Rake=-67 ; -166
+Dip=84 ; 24
+Pdc=56
+Pclvd=44
+Piso=0
+Variance=1.527e-11
+VarRed=5.938e+00
+Var/Pdc=2.733e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=553
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=553
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=553
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=553
+Mxx=-2.379
+Mxy=3.577
+Mxz=-4.970
+Myy=4.713
+Myz=-13.484
+Mzz=-2.334
+Mo=1.49954e+21
+Mw=3.4
+Strike=160 ; 328
+Rake=-88 ; -102
+Dip=82 ; 8
+Pdc=54
+Pclvd=46
+Piso=0
+Variance=1.456e-11
+VarRed=9.931e+00
+Var/Pdc=2.671e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=563
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=563
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=563
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=563
+Mxx=-2.196
+Mxy=-3.011
+Mxz=1.863
+Myy=-0.212
+Myz=4.482
+Mzz=2.408
+Mo=6.13119e+20
+Mw=3.2
+Strike=155 ; 271
+Rake=116 ; 30
+Dip=76 ; 29
+Pdc=78
+Pclvd=22
+Piso=0
+Variance=1.255e-11
+VarRed=1.134e+00
+Var/Pdc=1.600e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=562
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=562
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=562
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=562
+Mxx=-3.279
+Mxy=-3.323
+Mxz=0.824
+Myy=1.329
+Myz=2.418
+Mzz=1.950
+Mo=4.99602e+20
+Mw=3.1
+Strike=155 ; 257
+Rake=140 ; 20
+Dip=75 ; 52
+Pdc=63
+Pclvd=37
+Piso=0
+Variance=1.261e-11
+VarRed=7.585e-01
+Var/Pdc=1.995e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=565
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=565
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=565
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=565
+Mxx=0.168
+Mxy=-2.089
+Mxz=3.629
+Myy=-3.203
+Myz=7.705
+Mzz=3.035
+Mo=9.25367e+20
+Mw=3.3
+Strike=155 ; 334
+Rake=90 ; 89
+Dip=78 ; 12
+Pdc=76
+Pclvd=24
+Piso=0
+Variance=1.225e-11
+VarRed=4.206e+00
+Var/Pdc=1.606e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=566
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=566
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=566
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=566
+Mxx=1.292
+Mxy=-1.629
+Mxz=4.256
+Myy=-4.489
+Myz=8.763
+Mzz=3.196
+Mo=1.05785e+21
+Mw=3.3
+Strike=154 ; 6
+Rake=83 ; 121
+Dip=79 ; 13
+Pdc=74
+Pclvd=26
+Piso=0
+Variance=1.204e-11
+VarRed=6.264e+00
+Var/Pdc=1.635e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=567
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=567
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=567
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=567
+Mxx=2.283
+Mxy=-1.262
+Mxz=4.665
+Myy=-5.535
+Myz=9.425
+Mzz=3.251
+Mo=1.15292e+21
+Mw=3.3
+Strike=153 ; 22
+Rake=78 ; 138
+Dip=79 ; 16
+Pdc=71
+Pclvd=29
+Piso=0
+Variance=1.183e-11
+VarRed=8.127e+00
+Var/Pdc=1.670e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=568
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=568
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=568
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=568
+Mxx=3.085
+Mxy=-1.039
+Mxz=4.839
+Myy=-6.279
+Myz=9.699
+Mzz=3.194
+Mo=1.20306e+21
+Mw=3.4
+Strike=152 ; 29
+Rake=75 ; 146
+Dip=80 ; 18
+Pdc=67
+Pclvd=33
+Piso=0
+Variance=1.167e-11
+VarRed=9.425e+00
+Var/Pdc=1.730e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=568
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=568
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=568
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=568
+Mxx=2.950
+Mxy=1.342
+Mxz=4.541
+Myy=-4.648
+Myz=3.875
+Mzz=1.697
+Mo=7.25096e+20
+Mw=3.2
+Strike=146 ; 44
+Rake=54 ; 166
+Dip=82 ; 36
+Pdc=65
+Pclvd=35
+Piso=0
+Variance=1.036e-11
+VarRed=4.716e+00
+Var/Pdc=1.593e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=0.537
+Mxy=2.404
+Mxz=2.847
+Myy=-2.699
+Myz=7.448
+Mzz=2.162
+Mo=8.63953e+20
+Mw=3.3
+Strike=165 ; 58
+Rake=70 ; 162
+Dip=84 ; 21
+Pdc=77
+Pclvd=23
+Piso=0
+Variance=1.528e-11
+VarRed=4.240e+00
+Var/Pdc=1.984e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=542
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=542
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=542
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=542
+Mxx=-0.052
+Mxy=1.497
+Mxz=3.539
+Myy=-2.175
+Myz=9.140
+Mzz=2.227
+Mo=1.01017e+21
+Mw=3.3
+Strike=162 ; 47
+Rake=79 ; 155
+Dip=85 ; 12
+Pdc=77
+Pclvd=23
+Piso=0
+Variance=1.554e-11
+VarRed=5.044e+00
+Var/Pdc=2.011e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=541
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=541
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=541
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=541
+Mxx=-0.721
+Mxy=0.583
+Mxz=4.151
+Myy=-1.381
+Myz=10.462
+Mzz=2.102
+Mo=1.13741e+21
+Mw=3.3
+Strike=159 ; 20
+Rake=87 ; 131
+Dip=86 ; 5
+Pdc=80
+Pclvd=20
+Piso=0
+Variance=1.580e-11
+VarRed=5.566e+00
+Var/Pdc=1.976e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=540
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=540
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=540
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=540
+Mxx=-1.406
+Mxy=-0.276
+Mxz=4.671
+Myy=-0.369
+Myz=11.347
+Mzz=1.775
+Mo=1.23469e+21
+Mw=3.4
+Strike=157 ; 295
+Rake=93 ; 48
+Dip=87 ; 4
+Pdc=84
+Pclvd=16
+Piso=0
+Variance=1.606e-11
+VarRed=5.735e+00
+Var/Pdc=1.921e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=539
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=539
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=539
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=539
+Mxx=-2.042
+Mxy=-1.026
+Mxz=5.087
+Myy=0.789
+Myz=11.745
+Mzz=1.253
+Mo=1.29446e+21
+Mw=3.4
+Strike=156 ; 260
+Rake=98 ; 14
+Dip=88 ; 8
+Pdc=88
+Pclvd=12
+Piso=0
+Variance=1.630e-11
+VarRed=5.533e+00
+Var/Pdc=1.854e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=539
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=539
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=539
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=539
+Mxx=-3.630
+Mxy=0.104
+Mxz=4.992
+Myy=2.481
+Myz=10.609
+Mzz=1.149
+Mo=1.19708e+21
+Mw=3.4
+Strike=151 ; 242
+Rake=102 ; 1
+Dip=90 ; 12
+Pdc=63
+Pclvd=37
+Piso=0
+Variance=1.810e-11
+VarRed=3.601e+00
+Var/Pdc=2.878e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=538
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=538
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=538
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=538
+Mxx=-4.087
+Mxy=-0.411
+Mxz=5.612
+Myy=3.822
+Myz=10.907
+Mzz=0.265
+Mo=1.27891e+21
+Mw=3.4
+Strike=329 ; 236
+Rake=-107 ; -4
+Dip=89 ; 17
+Pdc=72
+Pclvd=28
+Piso=0
+Variance=1.832e-11
+VarRed=3.433e+00
+Var/Pdc=2.539e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=537
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=537
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=537
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=537
+Mxx=-4.317
+Mxy=-0.766
+Mxz=6.046
+Myy=5.050
+Myz=10.640
+Mzz=-0.733
+Mo=1.30927e+21
+Mw=3.4
+Strike=328 ; 231
+Rake=-110 ; -8
+Dip=87 ; 20
+Pdc=81
+Pclvd=19
+Piso=0
+Variance=1.851e-11
+VarRed=3.062e+00
+Var/Pdc=2.282e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=536
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=536
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=536
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=536
+Mxx=-4.270
+Mxy=-0.976
+Mxz=6.243
+Myy=6.039
+Myz=9.812
+Mzz=-1.769
+Mo=1.28385e+21
+Mw=3.4
+Strike=328 ; 227
+Rake=-113 ; -12
+Dip=85 ; 24
+Pdc=90
+Pclvd=10
+Piso=0
+Variance=1.868e-11
+VarRed=2.551e+00
+Var/Pdc=2.065e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=535
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=535
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=535
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=535
+Mxx=-3.907
+Mxy=-1.064
+Mxz=6.158
+Myy=6.670
+Myz=8.460
+Mzz=-2.762
+Mo=1.20127e+21
+Mw=3.4
+Strike=328 ; 223
+Rake=-116 ; -16
+Dip=83 ; 27
+Pdc=99
+Pclvd=1
+Piso=0
+Variance=1.882e-11
+VarRed=1.989e+00
+Var/Pdc=1.902e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=540
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=540
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=540
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=540
+Mxx=-3.003
+Mxy=0.776
+Mxz=4.238
+Myy=1.148
+Myz=9.765
+Mzz=1.855
+Mo=1.07077e+21
+Mw=3.3
+Strike=154 ; 255
+Rake=96 ; 11
+Dip=89 ; 6
+Pdc=53
+Pclvd=47
+Piso=0
+Variance=1.784e-11
+VarRed=3.541e+00
+Var/Pdc=3.378e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=539
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=539
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=539
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=539
+Mxx=-3.630
+Mxy=0.104
+Mxz=4.992
+Myy=2.481
+Myz=10.609
+Mzz=1.149
+Mo=1.19708e+21
+Mw=3.4
+Strike=151 ; 242
+Rake=102 ; 1
+Dip=90 ; 12
+Pdc=63
+Pclvd=37
+Piso=0
+Variance=1.810e-11
+VarRed=3.601e+00
+Var/Pdc=2.878e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=542
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=542
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=542
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=542
+Mxx=-1.484
+Mxy=2.509
+Mxz=2.505
+Myy=-1.079
+Myz=6.633
+Mzz=2.563
+Mo=7.50788e+20
+Mw=3.2
+Strike=172 ; 63
+Rake=70 ; 160
+Dip=83 ; 21
+Pdc=40
+Pclvd=60
+Piso=0
+Variance=1.721e-11
+VarRed=2.848e+00
+Var/Pdc=4.250e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=541
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=541
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=541
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=541
+Mxx=-2.267
+Mxy=1.589
+Mxz=3.396
+Myy=-0.068
+Myz=8.418
+Mzz=2.335
+Mo=9.12419e+20
+Mw=3.3
+Strike=160 ; 31
+Rake=87 ; 141
+Dip=87 ; 4
+Pdc=43
+Pclvd=57
+Piso=0
+Variance=1.754e-11
+VarRed=3.270e+00
+Var/Pdc=4.106e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=538
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=538
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=538
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=538
+Mxx=-4.087
+Mxy=-0.411
+Mxz=5.612
+Myy=3.822
+Myz=10.907
+Mzz=0.265
+Mo=1.27891e+21
+Mw=3.4
+Strike=329 ; 236
+Rake=-107 ; -4
+Dip=89 ; 17
+Pdc=72
+Pclvd=28
+Piso=0
+Variance=1.832e-11
+VarRed=3.433e+00
+Var/Pdc=2.539e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-14.294
+Mxy=-7.359
+Mxz=17.958
+Myy=-2.341
+Myz=20.948
+Mzz=16.635
+Mo=3.25244e+21
+Mw=3.6
+Strike=135 ; 278
+Rake=101 ; 54
+Dip=75 ; 19
+Pdc=93
+Pclvd=7
+Piso=0
+Variance=9.306e-12
+VarRed=4.504e+01
+Var/Pdc=9.960e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=538
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=538
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=538
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=538
+Mxx=-4.087
+Mxy=-0.411
+Mxz=5.612
+Myy=3.822
+Myz=10.907
+Mzz=0.265
+Mo=1.27891e+21
+Mw=3.4
+Strike=329 ; 236
+Rake=-107 ; -4
+Dip=89 ; 17
+Pdc=72
+Pclvd=28
+Piso=0
+Variance=1.832e-11
+VarRed=3.433e+00
+Var/Pdc=2.539e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-14.294
+Mxy=-7.359
+Mxz=17.958
+Myy=-2.341
+Myz=20.948
+Mzz=16.635
+Mo=3.25244e+21
+Mw=3.6
+Strike=135 ; 278
+Rake=101 ; 54
+Dip=75 ; 19
+Pdc=93
+Pclvd=7
+Piso=0
+Variance=9.306e-12
+VarRed=4.504e+01
+Var/Pdc=9.960e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=538
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=538
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=538
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=538
+Mxx=-4.087
+Mxy=-0.411
+Mxz=5.612
+Myy=3.822
+Myz=10.907
+Mzz=0.265
+Mo=1.27891e+21
+Mw=3.4
+Strike=329 ; 236
+Rake=-107 ; -4
+Dip=89 ; 17
+Pdc=72
+Pclvd=28
+Piso=0
+Variance=1.832e-11
+VarRed=3.433e+00
+Var/Pdc=2.539e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-14.294
+Mxy=-7.359
+Mxz=17.958
+Myy=-2.341
+Myz=20.948
+Mzz=16.635
+Mo=3.25244e+21
+Mw=3.6
+Strike=135 ; 278
+Rake=101 ; 54
+Dip=75 ; 19
+Pdc=93
+Pclvd=7
+Piso=0
+Variance=9.306e-12
+VarRed=4.504e+01
+Var/Pdc=9.960e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-14.110
+Mxy=-7.435
+Mxz=17.828
+Myy=-2.567
+Myz=20.896
+Mzz=16.677
+Mo=3.24159e+21
+Mw=3.6
+Strike=136 ; 279
+Rake=101 ; 55
+Dip=75 ; 19
+Pdc=94
+Pclvd=6
+Piso=0
+Variance=9.904e-12
+VarRed=3.678e+01
+Var/Pdc=1.059e-13
+Quality=1
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=540
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=540
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=540
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=540
+Mxx=-13.899
+Mxy=-5.922
+Mxz=13.951
+Myy=-1.835
+Myz=20.006
+Mzz=15.735
+Mo=2.90789e+21
+Mw=3.6
+Strike=138 ; 275
+Rake=104 ; 48
+Dip=74 ; 21
+Pdc=81
+Pclvd=19
+Piso=0
+Variance=1.253e-11
+VarRed=2.594e+01
+Var/Pdc=1.550e-13
+Quality=1
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=535
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=535
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=535
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=535
+Mxx=2.971
+Mxy=-1.013
+Mxz=-5.170
+Myy=-3.928
+Myz=1.182
+Mzz=0.957
+Mo=5.82538e+20
+Mw=3.1
+Strike=218 ; 320
+Rake=137 ; 18
+Dip=76 ; 49
+Pdc=13
+Pclvd=87
+Piso=0
+Variance=1.688e-11
+VarRed=1.888e+00
+Var/Pdc=1.271e-12
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=539
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=539
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=539
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=539
+Mxx=-11.746
+Mxy=-5.056
+Mxz=10.888
+Myy=-2.024
+Myz=17.490
+Mzz=13.770
+Mo=2.46698e+21
+Mw=3.6
+Strike=140 ; 276
+Rake=105 ; 48
+Dip=74 ; 21
+Pdc=76
+Pclvd=24
+Piso=0
+Variance=1.407e-11
+VarRed=1.833e+01
+Var/Pdc=1.844e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=537
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=537
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=537
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=537
+Mxx=-5.044
+Mxy=-3.023
+Mxz=3.119
+Myy=-2.903
+Myz=9.967
+Mzz=7.947
+Mo=1.27442e+21
+Mw=3.4
+Strike=153 ; 293
+Rake=104 ; 52
+Dip=73 ; 22
+Pdc=66
+Pclvd=34
+Piso=0
+Variance=1.398e-11
+VarRed=3.806e+00
+Var/Pdc=2.128e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=537
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=537
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=537
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=537
+Mxx=-5.190
+Mxy=-2.946
+Mxz=3.349
+Myy=-2.624
+Myz=10.379
+Mzz=7.814
+Mo=1.30527e+21
+Mw=3.4
+Strike=153 ; 291
+Rake=104 ; 50
+Dip=74 ; 21
+Pdc=65
+Pclvd=35
+Piso=0
+Variance=2.109e-11
+VarRed=8.202e+00
+Var/Pdc=3.243e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=537
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=537
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=537
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=537
+Mxx=-5.150
+Mxy=-3.018
+Mxz=3.229
+Myy=-2.756
+Myz=10.170
+Mzz=7.906
+Mo=1.29153e+21
+Mw=3.4
+Strike=153 ; 292
+Rake=104 ; 51
+Dip=73 ; 22
+Pdc=65
+Pclvd=35
+Piso=0
+Variance=1.812e-11
+VarRed=6.425e+00
+Var/Pdc=2.767e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-14.294
+Mxy=-7.359
+Mxz=17.958
+Myy=-2.341
+Myz=20.948
+Mzz=16.635
+Mo=3.25244e+21
+Mw=3.6
+Strike=135 ; 278
+Rake=101 ; 54
+Dip=75 ; 19
+Pdc=93
+Pclvd=7
+Piso=0
+Variance=9.306e-12
+VarRed=4.504e+01
+Var/Pdc=9.960e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-14.294
+Mxy=-7.359
+Mxz=17.958
+Myy=-2.341
+Myz=20.948
+Mzz=16.635
+Mo=3.25244e+21
+Mw=3.6
+Strike=135 ; 278
+Rake=101 ; 54
+Dip=75 ; 19
+Pdc=93
+Pclvd=7
+Piso=0
+Variance=9.306e-12
+VarRed=4.504e+01
+Var/Pdc=9.960e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=538
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=538
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=538
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=538
+Mxx=-4.087
+Mxy=-0.411
+Mxz=5.612
+Myy=3.822
+Myz=10.907
+Mzz=0.265
+Mo=1.27891e+21
+Mw=3.4
+Strike=329 ; 236
+Rake=-107 ; -4
+Dip=89 ; 17
+Pdc=72
+Pclvd=28
+Piso=0
+Variance=1.832e-11
+VarRed=3.433e+00
+Var/Pdc=2.539e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-14.294
+Mxy=-7.359
+Mxz=17.958
+Myy=-2.341
+Myz=20.948
+Mzz=16.635
+Mo=3.25244e+21
+Mw=3.6
+Strike=135 ; 278
+Rake=101 ; 54
+Dip=75 ; 19
+Pdc=93
+Pclvd=7
+Piso=0
+Variance=9.306e-12
+VarRed=4.504e+01
+Var/Pdc=9.960e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=538
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=538
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=538
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=538
+Mxx=-4.087
+Mxy=-0.411
+Mxz=5.612
+Myy=3.822
+Myz=10.907
+Mzz=0.265
+Mo=1.27891e+21
+Mw=3.4
+Strike=329 ; 236
+Rake=-107 ; -4
+Dip=89 ; 17
+Pdc=72
+Pclvd=28
+Piso=0
+Variance=1.832e-11
+VarRed=3.433e+00
+Var/Pdc=2.539e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=488
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=488
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=488
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=488
+Mxx=-16.000
+Mxy=-4.989
+Mxz=17.427
+Myy=-1.286
+Myz=17.839
+Mzz=17.287
+Mo=3.03369e+21
+Mw=3.6
+Strike=129 ; 271
+Rake=103 ; 53
+Dip=73 ; 21
+Pdc=84
+Pclvd=16
+Piso=0
+Variance=5.574e-12
+VarRed=4.939e+01
+Var/Pdc=6.627e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=488
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=488
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=488
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=488
+Mxx=-16.000
+Mxy=-4.989
+Mxz=17.427
+Myy=-1.286
+Myz=17.839
+Mzz=17.287
+Mo=3.03369e+21
+Mw=3.6
+Strike=129 ; 271
+Rake=103 ; 53
+Dip=73 ; 21
+Pdc=84
+Pclvd=16
+Piso=0
+Variance=5.574e-12
+VarRed=4.939e+01
+Var/Pdc=6.627e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=488
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=488
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=488
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=488
+Mxx=-16.000
+Mxy=-4.989
+Mxz=17.427
+Myy=-1.286
+Myz=17.839
+Mzz=17.287
+Mo=3.03369e+21
+Mw=3.6
+Strike=129 ; 271
+Rake=103 ; 53
+Dip=73 ; 21
+Pdc=84
+Pclvd=16
+Piso=0
+Variance=5.574e-12
+VarRed=4.939e+01
+Var/Pdc=6.627e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=488
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=488
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=488
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=488
+Mxx=-15.620
+Mxy=-7.301
+Mxz=18.257
+Myy=-2.588
+Myz=20.677
+Mzz=18.208
+Mo=3.3216e+21
+Mw=3.6
+Strike=134 ; 278
+Rake=101 ; 56
+Dip=74 ; 20
+Pdc=90
+Pclvd=10
+Piso=0
+Variance=5.912e-12
+VarRed=4.968e+01
+Var/Pdc=6.537e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=488
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=488
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=488
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=488
+Mxx=-15.620
+Mxy=-7.301
+Mxz=18.257
+Myy=-2.588
+Myz=20.677
+Mzz=18.208
+Mo=3.3216e+21
+Mw=3.6
+Strike=134 ; 278
+Rake=101 ; 56
+Dip=74 ; 20
+Pdc=90
+Pclvd=10
+Piso=0
+Variance=5.912e-12
+VarRed=4.968e+01
+Var/Pdc=6.537e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-14.294
+Mxy=-7.359
+Mxz=17.958
+Myy=-2.341
+Myz=20.948
+Mzz=16.635
+Mo=3.25244e+21
+Mw=3.6
+Strike=135 ; 278
+Rake=101 ; 54
+Dip=75 ; 19
+Pdc=93
+Pclvd=7
+Piso=0
+Variance=9.306e-12
+VarRed=4.504e+01
+Var/Pdc=9.960e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-14.294
+Mxy=-7.359
+Mxz=17.958
+Myy=-2.341
+Myz=20.948
+Mzz=16.635
+Mo=3.25244e+21
+Mw=3.6
+Strike=135 ; 278
+Rake=101 ; 54
+Dip=75 ; 19
+Pdc=93
+Pclvd=7
+Piso=0
+Variance=9.306e-12
+VarRed=4.504e+01
+Var/Pdc=9.960e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=488
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=488
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=488
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=488
+Mxx=-15.620
+Mxy=-7.301
+Mxz=18.257
+Myy=-2.588
+Myz=20.677
+Mzz=18.208
+Mo=3.3216e+21
+Mw=3.6
+Strike=134 ; 278
+Rake=101 ; 56
+Dip=74 ; 20
+Pdc=90
+Pclvd=10
+Piso=0
+Variance=5.912e-12
+VarRed=4.968e+01
+Var/Pdc=6.537e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=488
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=488
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=488
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=488
+Mxx=-15.620
+Mxy=-7.301
+Mxz=18.257
+Myy=-2.588
+Myz=20.677
+Mzz=18.208
+Mo=3.3216e+21
+Mw=3.6
+Strike=134 ; 278
+Rake=101 ; 56
+Dip=74 ; 20
+Pdc=90
+Pclvd=10
+Piso=0
+Variance=5.912e-12
+VarRed=4.968e+01
+Var/Pdc=6.537e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=488
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=488
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=488
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=488
+Mxx=-15.620
+Mxy=-7.301
+Mxz=18.257
+Myy=-2.588
+Myz=20.677
+Mzz=18.208
+Mo=3.3216e+21
+Mw=3.6
+Strike=134 ; 278
+Rake=101 ; 56
+Dip=74 ; 20
+Pdc=90
+Pclvd=10
+Piso=0
+Variance=5.912e-12
+VarRed=4.968e+01
+Var/Pdc=6.537e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=488
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=488
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=488
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=488
+Mxx=-15.620
+Mxy=-7.301
+Mxz=18.257
+Myy=-2.588
+Myz=20.677
+Mzz=18.208
+Mo=3.3216e+21
+Mw=3.6
+Strike=134 ; 278
+Rake=101 ; 56
+Dip=74 ; 20
+Pdc=90
+Pclvd=10
+Piso=0
+Variance=5.912e-12
+VarRed=4.968e+01
+Var/Pdc=6.537e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-14.294
+Mxy=-7.359
+Mxz=17.958
+Myy=-2.341
+Myz=20.948
+Mzz=16.635
+Mo=3.25244e+21
+Mw=3.6
+Strike=135 ; 278
+Rake=101 ; 54
+Dip=75 ; 19
+Pdc=93
+Pclvd=7
+Piso=0
+Variance=9.306e-12
+VarRed=4.504e+01
+Var/Pdc=9.960e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=488
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=488
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=488
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=488
+Mxx=-15.620
+Mxy=-7.301
+Mxz=18.257
+Myy=-2.588
+Myz=20.677
+Mzz=18.208
+Mo=3.3216e+21
+Mw=3.6
+Strike=134 ; 278
+Rake=101 ; 56
+Dip=74 ; 20
+Pdc=90
+Pclvd=10
+Piso=0
+Variance=5.912e-12
+VarRed=4.968e+01
+Var/Pdc=6.537e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-14.294
+Mxy=-7.359
+Mxz=17.958
+Myy=-2.341
+Myz=20.948
+Mzz=16.635
+Mo=3.25244e+21
+Mw=3.6
+Strike=135 ; 278
+Rake=101 ; 54
+Dip=75 ; 19
+Pdc=93
+Pclvd=7
+Piso=0
+Variance=9.306e-12
+VarRed=4.504e+01
+Var/Pdc=9.960e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=488
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=488
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=488
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=488
+Mxx=-15.620
+Mxy=-7.301
+Mxz=18.257
+Myy=-2.588
+Myz=20.677
+Mzz=18.208
+Mo=3.3216e+21
+Mw=3.6
+Strike=134 ; 278
+Rake=101 ; 56
+Dip=74 ; 20
+Pdc=90
+Pclvd=10
+Piso=0
+Variance=5.912e-12
+VarRed=4.968e+01
+Var/Pdc=6.537e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=488
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=488
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=488
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=488
+Mxx=-13.508
+Mxy=-9.296
+Mxz=19.438
+Myy=-6.051
+Myz=27.039
+Mzz=19.559
+Mo=3.86575e+21
+Mw=3.7
+Strike=141 ; 290
+Rake=99 ; 60
+Dip=75 ; 17
+Pdc=92
+Pclvd=8
+Piso=0
+Variance=5.265e-12
+VarRed=6.157e+01
+Var/Pdc=5.711e-14
+Quality=3
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=488
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=488
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=488
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=488
+Mxx=-13.734
+Mxy=-7.181
+Mxz=18.554
+Myy=-5.102
+Myz=24.214
+Mzz=18.836
+Mo=3.55015e+21
+Mw=3.7
+Strike=139 ; 287
+Rake=99 ; 60
+Dip=75 ; 17
+Pdc=84
+Pclvd=16
+Piso=0
+Variance=4.573e-12
+VarRed=6.371e+01
+Var/Pdc=5.439e-14
+Quality=3
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=2041
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=499
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=1944
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=487
+Mxx=-1.794
+Mxy=6.691
+Mxz=6.441
+Myy=-8.317
+Myz=8.006
+Mzz=10.111
+Mo=1.50614e+21
+Mw=3.4
+Strike=180 ; 58
+Rake=54 ; 139
+Dip=63 ; 44
+Pdc=55
+Pclvd=45
+Piso=0
+Variance=1.859e-11
+VarRed=8.059e+00
+Var/Pdc=3.369e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=484
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=484
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=484
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=484
+Mxx=-9.770
+Mxy=-4.489
+Mxz=11.366
+Myy=-2.676
+Myz=18.266
+Mzz=12.446
+Mo=2.45954e+21
+Mw=3.6
+Strike=143 ; 282
+Rake=102 ; 50
+Dip=76 ; 18
+Pdc=77
+Pclvd=23
+Piso=0
+Variance=1.083e-11
+VarRed=2.770e+01
+Var/Pdc=1.408e-13
+Quality=1
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=488
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=488
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=488
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=488
+Mxx=-13.734
+Mxy=-7.181
+Mxz=18.554
+Myy=-5.102
+Myz=24.214
+Mzz=18.836
+Mo=3.55015e+21
+Mw=3.7
+Strike=139 ; 287
+Rake=99 ; 60
+Dip=75 ; 17
+Pdc=84
+Pclvd=16
+Piso=0
+Variance=4.573e-12
+VarRed=6.371e+01
+Var/Pdc=5.439e-14
+Quality=3
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=488
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=488
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=488
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=488
+Mxx=-13.734
+Mxy=-7.181
+Mxz=18.554
+Myy=-5.102
+Myz=24.214
+Mzz=18.836
+Mo=3.55015e+21
+Mw=3.7
+Strike=139 ; 287
+Rake=99 ; 60
+Dip=75 ; 17
+Pdc=84
+Pclvd=16
+Piso=0
+Variance=4.573e-12
+VarRed=6.371e+01
+Var/Pdc=5.439e-14
+Quality=3
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=488
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=488
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=488
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=488
+Mxx=-13.734
+Mxy=-7.181
+Mxz=18.554
+Myy=-5.102
+Myz=24.214
+Mzz=18.836
+Mo=3.55015e+21
+Mw=3.7
+Strike=139 ; 287
+Rake=99 ; 60
+Dip=75 ; 17
+Pdc=84
+Pclvd=16
+Piso=0
+Variance=4.573e-12
+VarRed=6.371e+01
+Var/Pdc=5.439e-14
+Quality=3
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-12.540
+Mxy=-9.382
+Mxz=19.064
+Myy=-5.581
+Myz=26.925
+Mzz=18.121
+Mo=3.78721e+21
+Mw=3.7
+Strike=142 ; 289
+Rake=99 ; 59
+Dip=76 ; 17
+Pdc=96
+Pclvd=4
+Piso=0
+Variance=8.354e-12
+VarRed=5.739e+01
+Var/Pdc=8.723e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=488
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=488
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=488
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=488
+Mxx=-13.734
+Mxy=-7.181
+Mxz=18.554
+Myy=-5.102
+Myz=24.214
+Mzz=18.836
+Mo=3.55015e+21
+Mw=3.7
+Strike=139 ; 287
+Rake=99 ; 60
+Dip=75 ; 17
+Pdc=84
+Pclvd=16
+Piso=0
+Variance=4.573e-12
+VarRed=6.371e+01
+Var/Pdc=5.439e-14
+Quality=3
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=488
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=488
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=488
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=488
+Mxx=-13.734
+Mxy=-7.181
+Mxz=18.554
+Myy=-5.102
+Myz=24.214
+Mzz=18.836
+Mo=3.55015e+21
+Mw=3.7
+Strike=139 ; 287
+Rake=99 ; 60
+Dip=75 ; 17
+Pdc=84
+Pclvd=16
+Piso=0
+Variance=4.573e-12
+VarRed=6.371e+01
+Var/Pdc=5.439e-14
+Quality=3
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=488
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=488
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=488
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=488
+Mxx=-13.734
+Mxy=-7.181
+Mxz=18.554
+Myy=-5.102
+Myz=24.214
+Mzz=18.836
+Mo=3.55015e+21
+Mw=3.7
+Strike=139 ; 287
+Rake=99 ; 60
+Dip=75 ; 17
+Pdc=84
+Pclvd=16
+Piso=0
+Variance=4.573e-12
+VarRed=6.371e+01
+Var/Pdc=5.439e-14
+Quality=3
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-0.178
+Mxy=4.472
+Mxz=0.821
+Myy=-1.418
+Myz=3.696
+Mzz=1.596
+Mo=6.05224e+20
+Mw=3.2
+Strike=181 ; 81
+Rake=42 ; 165
+Dip=78 ; 50
+Pdc=99
+Pclvd=1
+Piso=0
+Variance=1.729e-11
+VarRed=2.290e+00
+Var/Pdc=1.745e-13
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=488
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=488
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=488
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=488
+Mxx=-13.734
+Mxy=-7.181
+Mxz=18.554
+Myy=-5.102
+Myz=24.214
+Mzz=18.836
+Mo=3.55015e+21
+Mw=3.7
+Strike=139 ; 287
+Rake=99 ; 60
+Dip=75 ; 17
+Pdc=84
+Pclvd=16
+Piso=0
+Variance=4.573e-12
+VarRed=6.371e+01
+Var/Pdc=5.439e-14
+Quality=3
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=488
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=488
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=488
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=488
+Mxx=-13.734
+Mxy=-7.181
+Mxz=18.554
+Myy=-5.102
+Myz=24.214
+Mzz=18.836
+Mo=3.55015e+21
+Mw=3.7
+Strike=139 ; 287
+Rake=99 ; 60
+Dip=75 ; 17
+Pdc=84
+Pclvd=16
+Piso=0
+Variance=4.573e-12
+VarRed=6.371e+01
+Var/Pdc=5.439e-14
+Quality=3
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=488
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=488
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=488
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=488
+Mxx=-13.734
+Mxy=-7.181
+Mxz=18.554
+Myy=-5.102
+Myz=24.214
+Mzz=18.836
+Mo=3.55015e+21
+Mw=3.7
+Strike=139 ; 287
+Rake=99 ; 60
+Dip=75 ; 17
+Pdc=84
+Pclvd=16
+Piso=0
+Variance=4.573e-12
+VarRed=6.371e+01
+Var/Pdc=5.439e-14
+Quality=3
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=488
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=488
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=488
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=488
+Mxx=-1.251
+Mxy=-0.295
+Mxz=-0.315
+Myy=1.016
+Myz=2.163
+Mzz=0.235
+Mo=2.22471e+20
+Mw=2.9
+Strike=12 ; 153
+Rake=-86 ; -129
+Dip=85 ; 7
+Pdc=10
+Pclvd=90
+Piso=0
+Variance=1.494e-11
+VarRed=5.056e-01
+Var/Pdc=1.446e-12
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-12.536
+Mxy=-9.386
+Mxz=19.064
+Myy=-5.583
+Myz=26.926
+Mzz=18.119
+Mo=3.78728e+21
+Mw=3.7
+Strike=142 ; 289
+Rake=99 ; 59
+Dip=76 ; 17
+Pdc=96
+Pclvd=4
+Piso=0
+Variance=8.268e-12
+VarRed=5.765e+01
+Var/Pdc=8.631e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-12.536
+Mxy=-9.386
+Mxz=19.064
+Myy=-5.583
+Myz=26.926
+Mzz=18.119
+Mo=3.78728e+21
+Mw=3.7
+Strike=142 ; 289
+Rake=99 ; 59
+Dip=76 ; 17
+Pdc=96
+Pclvd=4
+Piso=0
+Variance=8.268e-12
+VarRed=5.765e+01
+Var/Pdc=8.631e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-12.536
+Mxy=-9.386
+Mxz=19.064
+Myy=-5.583
+Myz=26.926
+Mzz=18.119
+Mo=3.78728e+21
+Mw=3.7
+Strike=142 ; 289
+Rake=99 ; 59
+Dip=76 ; 17
+Pdc=96
+Pclvd=4
+Piso=0
+Variance=8.268e-12
+VarRed=5.765e+01
+Var/Pdc=8.631e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-12.536
+Mxy=-9.386
+Mxz=19.064
+Myy=-5.583
+Myz=26.926
+Mzz=18.119
+Mo=3.78728e+21
+Mw=3.7
+Strike=142 ; 289
+Rake=99 ; 59
+Dip=76 ; 17
+Pdc=96
+Pclvd=4
+Piso=0
+Variance=8.268e-12
+VarRed=5.765e+01
+Var/Pdc=8.631e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-12.536
+Mxy=-9.386
+Mxz=19.064
+Myy=-5.583
+Myz=26.926
+Mzz=18.119
+Mo=3.78728e+21
+Mw=3.7
+Strike=142 ; 289
+Rake=99 ; 59
+Dip=76 ; 17
+Pdc=96
+Pclvd=4
+Piso=0
+Variance=8.268e-12
+VarRed=5.765e+01
+Var/Pdc=8.631e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-12.536
+Mxy=-9.386
+Mxz=19.064
+Myy=-5.583
+Myz=26.926
+Mzz=18.119
+Mo=3.78728e+21
+Mw=3.7
+Strike=142 ; 289
+Rake=99 ; 59
+Dip=76 ; 17
+Pdc=96
+Pclvd=4
+Piso=0
+Variance=8.268e-12
+VarRed=5.765e+01
+Var/Pdc=8.631e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-12.536
+Mxy=-9.386
+Mxz=19.064
+Myy=-5.583
+Myz=26.926
+Mzz=18.119
+Mo=3.78728e+21
+Mw=3.7
+Strike=142 ; 289
+Rake=99 ; 59
+Dip=76 ; 17
+Pdc=96
+Pclvd=4
+Piso=0
+Variance=8.268e-12
+VarRed=5.765e+01
+Var/Pdc=8.631e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-12.536
+Mxy=-9.386
+Mxz=19.064
+Myy=-5.583
+Myz=26.926
+Mzz=18.119
+Mo=3.78728e+21
+Mw=3.7
+Strike=142 ; 289
+Rake=99 ; 59
+Dip=76 ; 17
+Pdc=96
+Pclvd=4
+Piso=0
+Variance=8.268e-12
+VarRed=5.765e+01
+Var/Pdc=8.631e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-12.536
+Mxy=-9.386
+Mxz=19.064
+Myy=-5.583
+Myz=26.926
+Mzz=18.119
+Mo=3.78728e+21
+Mw=3.7
+Strike=142 ; 289
+Rake=99 ; 59
+Dip=76 ; 17
+Pdc=96
+Pclvd=4
+Piso=0
+Variance=8.268e-12
+VarRed=5.765e+01
+Var/Pdc=8.631e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-12.536
+Mxy=-9.386
+Mxz=19.064
+Myy=-5.583
+Myz=26.926
+Mzz=18.119
+Mo=3.78728e+21
+Mw=3.7
+Strike=142 ; 289
+Rake=99 ; 59
+Dip=76 ; 17
+Pdc=96
+Pclvd=4
+Piso=0
+Variance=8.268e-12
+VarRed=5.765e+01
+Var/Pdc=8.631e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-12.536
+Mxy=-9.386
+Mxz=19.064
+Myy=-5.583
+Myz=26.926
+Mzz=18.119
+Mo=3.78728e+21
+Mw=3.7
+Strike=142 ; 289
+Rake=99 ; 59
+Dip=76 ; 17
+Pdc=96
+Pclvd=4
+Piso=0
+Variance=8.268e-12
+VarRed=5.765e+01
+Var/Pdc=8.631e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-12.536
+Mxy=-9.386
+Mxz=19.064
+Myy=-5.583
+Myz=26.926
+Mzz=18.119
+Mo=3.78728e+21
+Mw=3.7
+Strike=142 ; 289
+Rake=99 ; 59
+Dip=76 ; 17
+Pdc=96
+Pclvd=4
+Piso=0
+Variance=8.268e-12
+VarRed=5.765e+01
+Var/Pdc=8.631e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-12.536
+Mxy=-9.386
+Mxz=19.064
+Myy=-5.583
+Myz=26.926
+Mzz=18.119
+Mo=3.78728e+21
+Mw=3.7
+Strike=142 ; 289
+Rake=99 ; 59
+Dip=76 ; 17
+Pdc=96
+Pclvd=4
+Piso=0
+Variance=8.268e-12
+VarRed=5.765e+01
+Var/Pdc=8.631e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-12.536
+Mxy=-9.386
+Mxz=19.064
+Myy=-5.583
+Myz=26.926
+Mzz=18.119
+Mo=3.78728e+21
+Mw=3.7
+Strike=142 ; 289
+Rake=99 ; 59
+Dip=76 ; 17
+Pdc=96
+Pclvd=4
+Piso=0
+Variance=8.268e-12
+VarRed=5.765e+01
+Var/Pdc=8.631e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-12.536
+Mxy=-9.386
+Mxz=19.064
+Myy=-5.583
+Myz=26.926
+Mzz=18.119
+Mo=3.78728e+21
+Mw=3.7
+Strike=142 ; 289
+Rake=99 ; 59
+Dip=76 ; 17
+Pdc=96
+Pclvd=4
+Piso=0
+Variance=8.268e-12
+VarRed=5.765e+01
+Var/Pdc=8.631e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-12.536
+Mxy=-9.386
+Mxz=19.064
+Myy=-5.583
+Myz=26.926
+Mzz=18.119
+Mo=3.78728e+21
+Mw=3.7
+Strike=142 ; 289
+Rake=99 ; 59
+Dip=76 ; 17
+Pdc=96
+Pclvd=4
+Piso=0
+Variance=8.268e-12
+VarRed=5.765e+01
+Var/Pdc=8.631e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-12.536
+Mxy=-9.386
+Mxz=19.064
+Myy=-5.583
+Myz=26.926
+Mzz=18.119
+Mo=3.78728e+21
+Mw=3.7
+Strike=142 ; 289
+Rake=99 ; 59
+Dip=76 ; 17
+Pdc=96
+Pclvd=4
+Piso=0
+Variance=8.268e-12
+VarRed=5.765e+01
+Var/Pdc=8.631e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-14.294
+Mxy=-7.359
+Mxz=17.958
+Myy=-2.341
+Myz=20.948
+Mzz=16.635
+Mo=3.25244e+21
+Mw=3.6
+Strike=135 ; 278
+Rake=101 ; 54
+Dip=75 ; 19
+Pdc=93
+Pclvd=7
+Piso=0
+Variance=9.306e-12
+VarRed=4.504e+01
+Var/Pdc=9.960e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-14.294
+Mxy=-7.359
+Mxz=17.958
+Myy=-2.341
+Myz=20.948
+Mzz=16.635
+Mo=3.25244e+21
+Mw=3.6
+Strike=135 ; 278
+Rake=101 ; 54
+Dip=75 ; 19
+Pdc=93
+Pclvd=7
+Piso=0
+Variance=9.306e-12
+VarRed=4.504e+01
+Var/Pdc=9.960e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=488
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=488
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=488
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=488
+Mxx=-15.620
+Mxy=-7.301
+Mxz=18.257
+Myy=-2.588
+Myz=20.677
+Mzz=18.208
+Mo=3.3216e+21
+Mw=3.6
+Strike=134 ; 278
+Rake=101 ; 56
+Dip=74 ; 20
+Pdc=90
+Pclvd=10
+Piso=0
+Variance=5.912e-12
+VarRed=4.968e+01
+Var/Pdc=6.537e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-0.000
+Mxy=-0.000
+Mxz=-0.000
+Myy=-0.000
+Myz=-0.000
+Mzz=0.000
+Mo=0
+Mw=-inf
+Strike=360 ; 180
+Rake=90 ; 90
+Dip=45 ; 45
+Pdc=-nan
+Pclvd=-nan
+Piso=-nan
+Variance=0.000e+00
+VarRed=-nan
+Var/Pdc=-nan
+Quality=0
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-12.536
+Mxy=-9.386
+Mxz=19.064
+Myy=-5.583
+Myz=26.926
+Mzz=18.119
+Mo=3.78728e+21
+Mw=3.7
+Strike=142 ; 289
+Rake=99 ; 59
+Dip=76 ; 17
+Pdc=96
+Pclvd=4
+Piso=0
+Variance=8.268e-12
+VarRed=5.765e+01
+Var/Pdc=8.631e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-12.536
+Mxy=-9.386
+Mxz=19.064
+Myy=-5.583
+Myz=26.926
+Mzz=18.119
+Mo=3.78728e+21
+Mw=3.7
+Strike=142 ; 289
+Rake=99 ; 59
+Dip=76 ; 17
+Pdc=96
+Pclvd=4
+Piso=0
+Variance=8.268e-12
+VarRed=5.765e+01
+Var/Pdc=8.631e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-12.536
+Mxy=-9.386
+Mxz=19.064
+Myy=-5.583
+Myz=26.926
+Mzz=18.119
+Mo=3.78728e+21
+Mw=3.7
+Strike=142 ; 289
+Rake=99 ; 59
+Dip=76 ; 17
+Pdc=96
+Pclvd=4
+Piso=0
+Variance=8.268e-12
+VarRed=5.765e+01
+Var/Pdc=8.631e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-12.536
+Mxy=-9.386
+Mxz=19.064
+Myy=-5.583
+Myz=26.926
+Mzz=18.119
+Mo=3.78728e+21
+Mw=3.7
+Strike=142 ; 289
+Rake=99 ; 59
+Dip=76 ; 17
+Pdc=96
+Pclvd=4
+Piso=0
+Variance=8.268e-12
+VarRed=5.765e+01
+Var/Pdc=8.631e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-12.381
+Mxy=-9.425
+Mxz=18.969
+Myy=-5.754
+Myz=26.889
+Mzz=18.134
+Mo=3.78e+21
+Mw=3.7
+Strike=142 ; 290
+Rake=99 ; 59
+Dip=76 ; 17
+Pdc=96
+Pclvd=4
+Piso=0
+Variance=9.131e-12
+VarRed=4.832e+01
+Var/Pdc=9.510e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-12.381
+Mxy=-9.425
+Mxz=18.969
+Myy=-5.754
+Myz=26.889
+Mzz=18.134
+Mo=3.78e+21
+Mw=3.7
+Strike=142 ; 290
+Rake=99 ; 59
+Dip=76 ; 17
+Pdc=96
+Pclvd=4
+Piso=0
+Variance=9.131e-12
+VarRed=4.832e+01
+Var/Pdc=9.510e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-12.381
+Mxy=-9.425
+Mxz=18.969
+Myy=-5.754
+Myz=26.889
+Mzz=18.134
+Mo=3.78e+21
+Mw=3.7
+Strike=142 ; 290
+Rake=99 ; 59
+Dip=76 ; 17
+Pdc=96
+Pclvd=4
+Piso=0
+Variance=9.131e-12
+VarRed=4.832e+01
+Var/Pdc=9.510e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-12.381
+Mxy=-9.425
+Mxz=18.969
+Myy=-5.754
+Myz=26.889
+Mzz=18.134
+Mo=3.78e+21
+Mw=3.7
+Strike=142 ; 290
+Rake=99 ; 59
+Dip=76 ; 17
+Pdc=96
+Pclvd=4
+Piso=0
+Variance=9.131e-12
+VarRed=4.832e+01
+Var/Pdc=9.510e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-12.381
+Mxy=-9.425
+Mxz=18.969
+Myy=-5.754
+Myz=26.889
+Mzz=18.134
+Mo=3.78e+21
+Mw=3.7
+Strike=142 ; 290
+Rake=99 ; 59
+Dip=76 ; 17
+Pdc=96
+Pclvd=4
+Piso=0
+Variance=9.131e-12
+VarRed=4.832e+01
+Var/Pdc=9.510e-14
+Quality=2
+Depth=55
+Station Information
+Station(0): B05D.helm  R=111.8km  AZI=91.5  W=4.005  Zcor=543
+Station(1): D03D.helm  R=93.3km  AZI=155.7  W=3.343  Zcor=543
+Station(2): DOSE.helm  R=80.0km  AZI=143.9  W=2.867  Zcor=543
+Station(3): LRIV.helm  R=27.9km  AZI=165.1  W=1.000  Zcor=543
+Mxx=-12.381
+Mxy=-9.425
+Mxz=18.969
+Myy=-5.754
+Myz=26.889
+Mzz=18.134
+Mo=3.78e+21
+Mw=3.7
+Strike=142 ; 290
+Rake=99 ; 59
+Dip=76 ; 17
+Pdc=96
+Pclvd=4
+Piso=0
+Variance=9.131e-12
+VarRed=4.832e+01
+Var/Pdc=9.510e-14
+Quality=2

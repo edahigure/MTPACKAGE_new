@@ -1,0 +1,154 @@
+#!/bin/bash
+
+source ./tdmt.config.linux
+
+
+ls *E.M.SAC> listE
+ls *N.M.SAC> listN
+ls *Z.M.SAC> listZ
+
+declare -a nameE 
+declare -a nameN 
+declare -a nameZ 
+
+
+contE=0;
+for next in `cat listE`
+do
+nameE[$contE]=$next
+contE=$((contE+1))
+done
+
+contN=0;
+for next in `cat listN`
+do
+nameN[$contN]=$next
+contN=$((contN+1))
+done
+
+
+contZ=0;
+for next in `cat listZ`
+do
+nameZ[$contZ]=$next
+contZ=$((contZ+1))
+done
+
+
+if (($contN != $contE &&  $contN != $contZ && $contE != $contZ)); then
+echo  not all N E Z components present.
+exit
+fi
+
+
+
+
+#echo ${nameE[@]}
+
+
+#deconvoluciona los sismogramas los pasa a centimetros, los rota y crea los archivos helm, aquí a diferencia con Dreger no se integra por lo que supongo que los datos están en ...?
+
+#los sismogramas se interpolaran a 1 muestra por seg 
+DT_int=1.0
+
+EVLO=-123.6000 
+EVLA=48.3000
+
+LCRN=0.02 
+HCRN=0.05
+
+
+rm debug
+1>debug
+
+if [ -f 'debug' ]; then
+
+for ((k=0;k<contE;k++))
+do
+
+
+IFS='.'  read -ra splited_E <<< ${nameE[k]}
+IFS='.'  read -ra splited_N <<< ${nameN[k]}
+IFS='.'  read -ra splited_Z <<< ${nameZ[k]}
+
+sac << eof
+
+setbb dt_int "${DT_int}"
+getbb dt_int
+
+setbb nameE "${nameE[k]}"
+getbb nameE
+
+setbb nameN "${nameN[k]}"
+getbb nameN
+
+setbb nameZ "${nameZ[k]}"
+getbb nameZ
+
+setbb lcrn $LCRN
+getbb lcrn
+
+setbb hcrn $HCRN
+getbb hcrn
+
+setbb evla $EVLA
+getbb evla
+
+setbb evlo $EVLO
+getbb evlo
+
+setbb zp_file_E "${splited_E[7]}_${splited_E[9]}.zp"
+getbb zp_file_E
+
+setbb zp_file_N "${splited_N[7]}_${splited_N[9]}.zp"
+getbb zp_file_N
+
+setbb zp_file_Z "${splited_Z[7]}_${splited_Z[9]}.zp"
+getbb zp_file_Z
+
+
+read %nameE
+rtr; taper
+transfer from polezero s  zp/%zp_file_E to none freq 0.001 0.01 0.08 0.5
+bp co %lcrn %hcrn p 2
+interpolate delta %dt_int
+write ${nameE[$k]}_deconv 
+
+read %nameN
+rtr; taper
+transfer from polezero s  zp/%zp_file_N to none freq 0.001 0.01 0.08 0.5
+bp co %lcrn %hcrn p 2
+interpolate delta %dt_int
+write ${nameN[$k]}_deconv 
+
+
+read %nameZ
+rtr; taper
+transfer from polezero s  zp/%zp_file_Z to none freq 0.001 0.01 0.08 0.5
+bp co %lcrn %hcrn p 2
+interpolate delta %dt_int
+write ${nameZ[$k]}_deconv
+
+
+
+read ${nameE[$k]}_deconv  ${nameN[$k]}_deconv 
+ch evla %evla evlo %evlo
+rot
+read more ${nameZ[$k]}_deconv
+mul 100
+write ${nameE[$k]}_rot ${nameN[$k]}_rot ${nameZ[$k]}_rot
+
+
+
+
+ 
+quit
+quit
+eof
+
+$REDI_MT_BINDIR/sac2helm out=${splited_E[7]}.helm
+
+done
+
+fi
+

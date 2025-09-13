@@ -1,0 +1,121 @@
+#!/bin/bash
+
+
+ls *E.M.SAC> listE
+ls *N.M.SAC> listN
+ls *Z.M.SAC> listZ
+
+
+EVLO=$1
+EVLA=$2
+
+# -121.464 36.755 0.02 0.05
+
+
+
+EVLO=-123.6000
+EVLA=48.3000
+
+LCRN=0.02 
+HCRN=0.05
+
+
+contE=0;
+for next in `cat listE`
+do
+contE=$((contE+1))
+done
+
+contN=0;
+for next in `cat listN`
+do
+contN=$((contN+1))
+done
+
+
+contZ=0;
+for next in `cat listZ`
+do
+contZ=$((contZ+1))
+done
+
+
+if (($contN != $contE &&  $contN != $contZ && $contE != $contZ)); then
+echo  not all N E Z components present.
+exit
+fi
+
+
+read -a nameE <<< `cat listE`
+read -a nameN <<< `cat listN`
+read -a nameZ <<< `cat listZ`
+
+
+
+
+#imprime la primera parte del archivo mt_inv.in
+
+zcor=0
+
+declare -a R_array
+
+rm mt_inv.in
+echo ${contE} $z 1 1 >> mt_inv.in
+
+read -a nameE <<< `cat listE`
+
+
+cont=0
+for next in `cat listE`
+do
+
+IFS=' '  read -ra delta_azimuth <<< `./dist_azi_sac ${next}  ${EVLO} ${EVLA}`
+echo dist_azi_sac ${next}  ${EVLO} ${EVLA}
+IFS=' '  read  dist <<< `./distance_sac ${next}  ${EVLO} ${EVLA}`
+IFS='.'  read -ra splited_E <<< ${nameE[cont]}
+
+R_array[${cont}]=${dist}
+
+
+echo  ${splited_E[7]}.helm ${delta_azimuth[@]} ${zcor} $NN_sample >> mt_inv.in
+echo  ${splited_E[7]}.helm ${delta_azimuth[@]} ${zcor} $NN_sample 
+
+cont=$((${cont}+1))
+
+done
+
+
+numR=${cont}
+z=8
+dir_gf=/home/edahi/Make_Green/gf_filt
+gf_name=gf_gil
+
+
+#escribe la parte final del archivo mt_inv.in
+
+for (( k=0;k<${numR};k++))
+do
+
+./interpolate4 ${gf_name}_$k $dir_gf ${R_array[$k]} $z
+
+echo ${gf_name}_$k 0 $NN_sample >> mt_inv.in
+
+done
+
+
+
+
+#$REDI_MT_BINDIR/tdmt_invc>plot
+
+
+#$REDI_MT_BINDIR/psigl<plot>plot.ps
+
+
+#rm list*
+#rm gil*
+#rm *.helm
+#rm vec
+#rm plot
+#rm MODEL.*
+
+
